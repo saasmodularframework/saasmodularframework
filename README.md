@@ -1,8 +1,8 @@
 <div align="center">
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=18&duration=4000&pause=1000&color=58A6FF&center=true&vCenter=true&width=680&lines=Full+Stack+Developer+%7C+Computer+Science+and+Applications;+Server+Replication+%7C+Database+Partitioning;+Plugin+Creation;+Retrieval-Augmented+Generation+Components+%7C+Feature+Stores;" alt="Typing SVG" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=18&duration=4000&pause=1000&color=58A6FF&center=true&vCenter=true&width=680&lines=Full+Stack+Developer+%7C+Computer+Science+and+Applications;+Cross+Servers+Replication+%7C+Databases+Partitioning;+Rendered+Computer+Graphics+Applications+;+Plugins+Creation+%7C+Feature+Stores+Components+;" alt="Typing SVG" />
 </div>
 
-<p align="center"><a href="https://linkedin.com/in/nataliia-rudnikova"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white&logoWidth=10" /></a>&nbsp;<a href="https://mobile-apps-server.onrender.com"><img src="https://img.shields.io/badge/Portfolio-876479?style=flat&logo=google-chrome&logoColor=white&logoWidth=10" /></a>&nbsp;<a href="https://www.figma.com"><img src="https://img.shields.io/badge/Figma-756364?style=flat&logo=figma&logoColor=white&logoWidth=10" /></a>&nbsp;<a href="#"><img src="https://img.shields.io/badge/LeetCode-787777?style=flat&logo=leetcode&logoColor=black&logoWidth=10" /></a>&nbsp;<a href="https://orcid.org/0009-0008-7057-4241"><img src="https://img.shields.io/badge/ORCID-404854?style=flat&logo=orcid&logoColor=white&logoWidth=10" /></a></p>
+<p align="center"><a href="https://linkedin.com/in/nataliia-rudnikova"><img src="https://img.shields.io/badge/LINKEDIN-0077B5?style=flat&logo=linkedin&logoColor=white&logoWidth=10" /></a>&nbsp;<a href="https://mobile-apps-server.onrender.com"><img src="https://img.shields.io/badge/MOBILEAPPLICATIONS-SERVER-404854?style=flat&logoColor=white&logoWidth=10" /></a>&nbsp;<a href="https://brochures-store.onrender.com/"><img src="https://img.shields.io/badge/WEBSITES-BROCHURE-756364?style=flat&logoColor=white&logoWidth=10" /></a>&nbsp;<a href="#"><img src="https://img.shields.io/badge/ARCHIVE_OF_WORKS-SPECIFICATIONS_SERVER-787777?style=flat&logoColor=white&logoWidth=10" /></a></p>
 
 <p align="right"><a href="https://reactnative.dev"><img src="https://img.shields.io/badge/react-80a1c1?style=flat&logo=react&logoColor=111827&logoWidth=10&color=80a1c1&labelColor=80a1c1" /></a>&nbsp;<a href="https://developer.apple.com/swiftui/"><img src="https://img.shields.io/badge/swift-80a1c1?style=flat&logo=swift&logoColor=111827&logoWidth=10&color=80a1c1&labelColor=80a1c1" /></a>&nbsp;<a href="https://www.php.net/"><img src="https://img.shields.io/badge/php-80a1c1?style=flat&logo=php&logoColor=111827&logoWidth=10&color=80a1c1&labelColor=80a1c1" /></a>&nbsp;<a href="https://dotnet.microsoft.com/en-us/languages/csharp"><img src="https://img.shields.io/badge/csharp-80a1c1?style=flat&logo=csharp&logoColor=111827&logoWidth=10&color=80a1c1&labelColor=80a1c1" /></a>&nbsp;<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://img.shields.io/badge/javascript-80a1c1?style=flat&logo=javascript&logoColor=111827&logoWidth=10&color=80a1c1&labelColor=80a1c1" /></a>&nbsp;<a href="https://www.typescriptlang.org"><img src="https://img.shields.io/badge/typescript-80a1c1?style=flat&logo=typescript&logoColor=111827&logoWidth=10&color=80a1c1&labelColor=80a1c1" /></a>&nbsp;<a href="https://angularjs.org/"><img src="https://img.shields.io/badge/angular.js-80a1c1?style=flat&logo=angular&logoColor=111827&logoWidth=10&color=80a1c1&labelColor=80a1c1" /></a>&nbsp;<a href="https://pub.dev/"><img src="https://img.shields.io/badge/flutter-80a1c1?style=flat&logo=flutter&logoColor=111827&logoWidth=10&color=80a1c1&labelColor=80a1c1" /></a>&nbsp;<a href="https://dotnet.microsoft.com/apps/aspnet/web-apps/blazor"><img src="https://img.shields.io/badge/blazor-80a1c1?style=flat&logo=blazor&logoColor=111827&logoWidth=10&color=80a1c1&labelColor=80a1c1" /></a>&nbsp;<a href="https://www.djangoproject.com/"><img src="https://img.shields.io/badge/django-80a1c1?style=flat&logo=django&logoColor=111827&logoWidth=10&color=80a1c1&labelColor=80a1c1" /></a>&nbsp;<a href="https://nodejs.org/docs/latest/api/"><img src="https://img.shields.io/badge/node.js-80a1c1?style=flat&logo=nodedotjs&logoColor=111827&logoWidth=10&color=80a1c1&labelColor=80a1c1" /></a></p>
 
@@ -15,6 +15,16 @@
 <p align="right">
   <a href="https://mobile-apps-server.onrender.com" target="_blank"><img src="svg/saas-application.svg" alt="saas-applications" /></a>&nbsp;
 </p>
+
+
+
+
+
+
+
+
+
+
 
 
 
